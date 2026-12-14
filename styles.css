@@ -274,8 +274,8 @@ a {
 /* Hero */
 .hero {
   background:
-    radial-gradient(circle at 85% 20%, rgba(245, 158, 11, 0.18), transparent 45%),
-    linear-gradient(135deg, var(--slate-950) 0%, #152238 60%, #1e293b 100%);
+    linear-gradient(115deg, rgba(11, 17, 32, 0.92) 0%, rgba(15, 23, 42, 0.84) 55%, rgba(15, 23, 42, 0.72) 100%),
+    url("images/project-slate.jpg") center / cover no-repeat;
   color: var(--white);
   padding: 4.5rem 0 5rem;
 }
@@ -784,28 +784,45 @@ input:focus {
 }
 
 .project-card__visual {
-  height: 175px;
+  height: 235px;
   padding: 1rem;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   position: relative;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.project-card__visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.42) 0%, rgba(15, 23, 42, 0.06) 55%, rgba(15, 23, 42, 0.25) 100%);
+  pointer-events: none;
+}
+
+.project-pill,
+.project-loc {
+  position: relative;
+  z-index: 1;
 }
 
 .visual--slate {
-  background: linear-gradient(135deg, #1e293b 0%, #334155 55%, #0f172a 100%);
+  background-image: url("images/project-slate.jpg");
 }
 
 .visual--flat {
-  background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+  background-image: url("images/project-flat.jpg");
 }
 
 .visual--tile {
-  background: linear-gradient(135deg, #334155 0%, #92400e 100%);
+  background-image: url("images/project-tile.jpg");
 }
 
 .visual--chimney {
-  background: linear-gradient(135deg, #451a03 0%, #b45309 100%);
+  background-image: url("images/project-chimney.jpg");
 }
 
 .project-pill,
