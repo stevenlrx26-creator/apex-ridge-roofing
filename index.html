@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Ridge Roofing | Trusted Roofers in Manchester &amp; Cheshire</title>
+  <meta
+    name="description"
+    content="NFRC &amp; TrustMark accredited roofers serving Greater Manchester &amp; Cheshire. New pitched roofs, EPDM &amp; GRP flat roofs, emergency repairs &amp; instant online roof estimates."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Demo Attribution Bar -->
+  <div class="demo-bar">
+    <div class="container demo-bar__inner">
+      <span><strong>Live Concept Demo</strong> — Built by <strong>Trade Craft Digital</strong> for UK Roofing Contractors</span>
+      <a href="#calculator" class="demo-bar__link">Try the Instant Quote Calculator ↓</a>
+    </div>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__items">
+        <span><span class="dot-live"></span> 24/7 Emergency Leak Response — Manchester &amp; Cheshire</span>
+        <span class="hide-mobile">•</span>
+        <span class="hide-mobile">Free Drone Roof Inspections</span>
+      </div>
+      <a href="tel:01614960821" class="utility-bar__phone">Call Free: <strong>0161 496 0821</strong></a>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Apex Ridge Roofing Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 18L16 6L29 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 15.5V26H24V15.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13 26V20H19V26" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>Apex Ridge</strong>
+          <small>ROOFING &amp; GUTTERING</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#calculator">Quote Calculator</a>
+        <a href="#projects">Recent Work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:01614960821" class="btn btn--ghost hide-tablet">0161 496 0821</a>
+        <a href="#calculator" class="btn btn--primary">Get Instant Estimate</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="trust-pill">
+            <span class="stars" aria-label="4.9 out of 5 stars">★★★★★</span>
+            <span><strong>4.9/5</strong> from 184 verified local reviews</span>
+          </div>
+
+          <h1>Built to Weather the North West. Guaranteed for 20 Years.</h1>
+          <p class="hero__lead">
+            Specialist slate &amp; tiled roof replacements, seamless EPDM/GRP flat roofs, and rapid leak repairs across
+            <strong>Greater Manchester &amp; Cheshire</strong>. Transparent fixed quotes — zero hidden extras.
+          </p>
+
+          <div class="hero__ctas">
+            <a href="#calculator" class="btn btn--primary btn--lg">Calculate My Roof Estimate →</a>
+            <a href="tel:01614960821" class="btn btn--outline-light btn--lg">Call 0161 496 0821</a>
+          </div>
+
+          <div class="hero__badges">
+            <div class="badge-item">
+              <strong>NFRC</strong>
+              <span>Accredited Member</span>
+            </div>
+            <div class="badge-item">
+              <strong>£5M</strong>
+              <span>Public Liability</span>
+            </div>
+            <div class="badge-item">
+              <strong>20-Year</strong>
+              <span>Written Warranty</span>
+            </div>
+            <div class="badge-item">
+              <strong>Free</strong>
+              <span>HD Drone Survey</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Highlight Card -->
+        <aside class="hero-card" aria-label="Quick Survey Request">
+          <div class="hero-card__top">
+            <span class="tag tag--amber">Same-Week Surveys Available</span>
+            <h2>Book Your Free HD Drone Roof Inspection</h2>
+            <p>See exact photos of your roof before you spend a penny. No pushy sales — just an honest written report.</p>
+          </div>
+
+          <ul class="checklist">
+            <li>Full HD aerial photos of tiles, ridge &amp; flashing</li>
+            <li>Itemised fixed-price written quotation within 24 hours</li>
+            <li>Scaffolding, waste skip &amp; site clean-up included</li>
+          </ul>
+
+          <form class="quick-form" id="heroForm">
+            <div class="form-row">
+              <label for="heroName" class="sr-only">Your Name</label>
+              <input type="text" id="heroName" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-row form-row--split">
+              <div>
+                <label for="heroPhone" class="sr-only">UK Phone Number</label>
+                <input type="tel" id="heroPhone" name="phone" placeholder="Phone (e.g. 07700 900123)" required />
+              </div>
+              <div>
+                <label for="heroPostcode" class="sr-only">Postcode</label>
+                <input type="text" id="heroPostcode" name="postcode" placeholder="Postcode (e.g. M20)" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Request Free Drone Survey</button>
+            <p class="form-note">We usually call back within 30 minutes (Mon–Sat, 7am–7pm).</p>
+            <div class="form-success" id="heroFormSuccess" hidden>
+              ✓ Thanks! Our lead surveyor will call you shortly to arrange your free inspection.
+            </div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip" aria-label="Accreditations">
+      <div class="container trust-strip__inner">
+        <span class="trust-strip__label">Trusted &amp; Accredited By</span>
+        <div class="trust-strip__logos">
+          <span>Checkatrade <strong>9.9/10</strong></span>
+          <span>TrustMark Approved</span>
+          <span>NFRC Competent Person</span>
+          <span>Which? Trusted Traders</span>
+          <span>Firestone EPDM Approved</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Our Roofing Services</span>
+          <h2>Everything Your Roof Needs, Under One Guaranteed Team</h2>
+          <p>No sub-contractors. Every project is completed by our in-house Manchester &amp; Cheshire roofing specialists.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__icon">🏠</div>
+            <h3>New Pitched Roofs</h3>
+            <p>Full strip &amp; re-roof in natural Welsh slate, clay, or concrete tiles with breathable membrane and dry-ridge systems.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">Guide from <strong>£4,800</strong></span>
+              <a href="#calculator" data-preset="replacement">Estimate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">📐</div>
+            <h3>EPDM &amp; GRP Flat Roofs</h3>
+            <p>Seamless Firestone rubber and fibreglass flat roofs for extensions, dormers, and garages with a 25-year lifespan.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">Guide from <strong>£1,450</strong></span>
+              <a href="#calculator" data-preset="flat">Estimate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">⚡</div>
+            <h3>Emergency Leak &amp; Storm Repairs</h3>
+            <p>Fast call-outs for slipped slates, storm damage, cracked valley gutters, and active leaks before water damages ceilings.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">Guide from <strong>£280</strong></span>
+              <a href="#calculator" data-preset="repair">Estimate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">🧱</div>
+            <h3>Chimney &amp; Leadwork</h3>
+            <p>Code 4/5 lead flashing, chimney repointing, cowl fitting, and stack rebuilds to stop stubborn damp patches.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">Guide from <strong>£450</strong></span>
+              <a href="#calculator" data-preset="chimney">Estimate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">💧</div>
+            <h3>Fascias, Soffits &amp; Guttering</h3>
+            <p>Full replacement uPVC roofline packages in white, anthracite grey, or black — zero-maintenance and rot-proof.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">Guide from <strong>£1,100</strong></span>
+              <a href="#calculator" data-preset="roofline">Estimate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">🪟</div>
+            <h3>Velux &amp; Roof Windows</h3>
+            <p>Certified installation and replacement of Velux windows and sun tunnels to brighten lofts and extensions.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">Guide from <strong>£950</strong></span>
+              <a href="#calculator" data-preset="replacement">Estimate →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Instant Roof Estimate Calculator -->
+    <section class="section section--dark" id="calculator">
+      <div class="container">
+        <div class="section-head section-head--light">
+          <span class="eyebrow eyebrow--amber">Instant Online Estimator</span>
+          <h2>Get a Realistic Roof Estimate in 30 Seconds</h2>
+          <p>Select your options below for an instant Manchester &amp; Cheshire ballpark price — no email required to see your figure.</p>
+        </div>
+
+        <div class="calc-shell">
+          <div class="calc-inputs">
+            <div class="calc-group">
+              <label class="calc-label">1. What work do you need?</label>
+              <div class="option-grid" id="serviceOptions">
+                <button type="button" class="opt-btn is-active" data-value="replacement">Full Roof Replacement</button>
+                <button type="button" class="opt-btn" data-value="flat">Flat Roof (EPDM / GRP)</button>
+                <button type="button" class="opt-btn" data-value="repair">Leak / Storm Repair</button>
+                <button type="button" class="opt-btn" data-value="roofline">Fascias &amp; Guttering</button>
+                <button type="button" class="opt-btn" data-value="chimney">Chimney &amp; Leadwork</button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <label class="calc-label">2. Property Type</label>
+              <div class="option-grid option-grid--4" id="propertyOptions">
+                <button type="button" class="opt-btn" data-value="terraced">Terraced</button>
+                <button type="button" class="opt-btn is-active" data-value="semi">Semi-Detached</button>
+                <button type="button" class="opt-btn" data-value="detached">Detached</button>
+                <button type="button" class="opt-btn" data-value="bungalow">Bungalow / Ext.</button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <label class="calc-label">3. Preferred Finish / Material</label>
+              <div class="option-grid option-grid--3" id="materialOptions">
+                <button type="button" class="opt-btn is-active" data-value="tiles">Concrete / Clay Tiles</button>
+                <button type="button" class="opt-btn" data-value="slate">Natural Welsh Slate</button>
+                <button type="button" class="opt-btn" data-value="epdm">EPDM / GRP Flat</button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <label class="calc-label">4. How soon do you need the work?</label>
+              <div class="option-grid option-grid--3" id="urgencyOptions">
+                <button type="button" class="opt-btn" data-value="urgent">Urgent Leak (ASAP)</button>
+                <button type="button" class="opt-btn is-active" data-value="soon">Within 2–4 Weeks</button>
+                <button type="button" class="opt-btn" data-value="planning">Planning (1–3 Months)</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Result Panel -->
+          <div class="calc-result">
+            <div class="calc-result__badge">Estimated Ballpark Range (Incl. VAT &amp; Materials)</div>
+            <div class="calc-result__price" id="estimateRange">£5,600 – £7,200</div>
+            <p class="calc-result__meta" id="estimateSummary">
+              Semi-Detached • Full Roof Replacement • Concrete / Clay Tiles • Est. 3–5 days
+            </p>
+
+            <div class="calc-included">
+              <h4>Typically Includes:</h4>
+              <ul id="estimateIncludes">
+                <li>Full scaffolding erection &amp; safety netting</li>
+                <li>Strip old roof, new breathable felt &amp; treated battens</li>
+                <li>Dry-ridge &amp; dry-verge stormproof system</li>
+                <li>Licensed waste skip &amp; full site clean-up</li>
+                <li>20-year insurance-backed workmanship guarantee</li>
+              </ul>
+            </div>
+
+            <form class="calc-lead-form" id="calcForm">
+              <p class="calc-lead-form__title">Want an exact fixed quote? Book your free drone survey:</p>
+              <div class="form-row form-row--split">
+                <input type="text" name="name" placeholder="Your name" required />
+                <input type="text" name="postcode" placeholder="Postcode (e.g. SK7)" required />
+              </div>
+              <div class="form-row">
+                <input type="tel" name="phone" placeholder="UK phone number" required />
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">Lock In Free Fixed Quote</button>
+              <div class="form-success" id="calcFormSuccess" hidden>
+                ✓ Estimate saved! We'll call you shortly with available survey slots for your postcode.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <span class="eyebrow">Recent Local Projects</span>
+            <h2>Real Work Across Greater Manchester &amp; Cheshire</h2>
+          </div>
+          <div class="filter-tabs" id="projectFilters" role="tablist" aria-label="Filter Projects">
+            <button type="button" class="filter-tab is-active" data-filter="all">All Projects</button>
+            <button type="button" class="filter-tab" data-filter="replacement">Re-Roofs</button>
+            <button type="button" class="filter-tab" data-filter="flat">Flat Roofs</button>
+            <button type="button" class="filter-tab" data-filter="repair">Repairs &amp; Leadwork</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="replacement">
+            <div class="project-card__visual visual--slate">
+              <span class="project-pill">Full Re-Roof</span>
+              <span class="project-loc">Didsbury, M20</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Victorian Semi — Natural Welsh Slate Re-Roof</h3>
+              <p>Complete strip of failing 100-year-old slates, new breathable membrane, Code 5 lead valleys, and dry-ridge system.</p>
+              <div class="project-specs">
+                <span>⏱ 5 Days</span>
+                <span>🛡 20-Yr Warranty</span>
+                <span>💷 £8,900</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="flat">
+            <div class="project-card__visual visual--flat">
+              <span class="project-pill">EPDM Flat Roof</span>
+              <span class="project-loc">Altrincham, WA14</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Rear Kitchen Extension — Warm Deck EPDM</h3>
+              <p>Replaced leaking felt roof with 120mm PIR insulation warm deck and seamless single-piece Firestone rubber membrane.</p>
+              <div class="project-specs">
+                <span>⏱ 2 Days</span>
+                <span>🛡 25-Yr Warranty</span>
+                <span>💷 £2,450</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="replacement">
+            <div class="project-card__visual visual--tile">
+              <span class="project-pill">Tiles + Roofline</span>
+              <span class="project-loc">Bramhall, SK7</span>
+            </div>
+            <div class="project-card__body">
+              <h3>4-Bed Detached — Anthracite Tiles &amp; uPVC</h3>
+              <p>Marley Modern smooth grey tiles paired with full anthracite grey fascias, vented soffits, and deep-flow guttering.</p>
+              <div class="project-specs">
+                <span>⏱ 6 Days</span>
+                <span>🛡 20-Yr Warranty</span>
+                <span>💷 £10,200</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="repair">
+            <div class="project-card__visual visual--chimney">
+              <span class="project-pill">Chimney &amp; Lead</span>
+              <span class="project-loc">Wilmslow, SK9</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Chimney Stack Repoint &amp; Code 5 Lead Flashing</h3>
+              <p>Resolved persistent bedroom ceiling damp by grinding out perished mortar, fitting new stepped lead flashing and flaunching.</p>
+              <div class="project-specs">
+                <span>⏱ 1 Day</span>
+                <span>🛡 10-Yr Warranty</span>
+                <span>💷 £920</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section section--tint" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Verified Homeowner Reviews</span>
+          <h2>Why Local Homeowners Recommend Apex Ridge</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p>“Used their online calculator on Sunday evening and got a drone inspection on Tuesday. The photos showed exactly why the valley was leaking. Fixed price matched the estimate to the penny and they left the driveway spotless.”</p>
+            <div class="review-card__author">
+              <strong>Martin &amp; Claire H.</strong>
+              <span>Didsbury, M20 • Full Slate Re-Roof</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p>“After two other roofers didn't even turn up, Apex Ridge came out the next morning during heavy rain, made the roof watertight immediately, and came back to redo the flat garage roof in EPDM. Brilliant lads.”</p>
+            <div class="review-card__author">
+              <strong>Sarah Patel</strong>
+              <span>Altrincham, WA14 • EPDM Flat Roof</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p>“No pushy sales pitch, clear itemised quote, and finished our entire detached roof and anthracite guttering in 5 days flat. The house looks brand new from the street.”</p>
+            <div class="review-card__author">
+              <strong>David Thornton</strong>
+              <span>Bramhall, SK7 • Tiles &amp; Roofline</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Areas Covered + FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div>
+          <span class="eyebrow">Areas We Cover</span>
+          <h2>Local Roofers Across Greater Manchester &amp; Cheshire</h2>
+          <p class="muted">We're based in South Manchester and cover a 25-mile radius with no call-out fees for quotes.</p>
+          <div class="areas-pills">
+            <span>Manchester</span>
+            <span>Didsbury</span>
+            <span>Chorlton</span>
+            <span>Stockport</span>
+            <span>Bramhall</span>
+            <span>Cheadle</span>
+            <span>Altrincham</span>
+            <span>Sale</span>
+            <span>Hale &amp; Bowdon</span>
+            <span>Wilmslow</span>
+            <span>Alderley Edge</span>
+            <span>Knutsford</span>
+            <span>Macclesfield</span>
+            <span>Salford &amp; Worsley</span>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <span class="eyebrow">Common Questions</span>
+          <h2>Straight Answers Before You Book</h2>
+
+          <details class="faq-item" open>
+            <summary>How accurate is your online roof estimate calculator?</summary>
+            <p>It gives a realistic local ballpark based on average Greater Manchester &amp; Cheshire roof sizes, scaffolding, and materials. During your free drone survey, we measure exact m² and give you a fixed written quote that won't change.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you charge for roof inspections or quotes?</summary>
+            <p>Never. Our HD drone inspections and itemised written quotes are 100% free with zero obligation.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are your new roofs covered by an insurance-backed guarantee?</summary>
+            <p>Yes. All full roof replacements include our 20-year workmanship guarantee plus manufacturer material warranties up to 30 years.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you take a deposit before starting work?</summary>
+            <p>For repairs we take £0 upfront — you pay on completion. For full roof replacements, we only request a materials deposit once scaffolding is erected and tiles are delivered to your property.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="cta-banner">
+      <div class="container cta-banner__inner">
+        <div>
+          <h2>Need an Honest Opinion on Your Roof?</h2>
+          <p>Get your instant ballpark price online or speak directly with our Manchester roofing team today.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a href="#calculator" class="btn btn--primary btn--lg">Use Estimate Calculator</a>
+          <a href="tel:01614960821" class="btn btn--outline-light btn--lg">0161 496 0821</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <strong class="footer__brand">Apex Ridge Roofing Ltd</strong>
+        <p>NFRC &amp; TrustMark accredited roofing contractors serving Greater Manchester &amp; Cheshire for over 15 years.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Roofing Services</a></li>
+          <li><a href="#calculator">Instant Quote Calculator</a></li>
+          <li><a href="#projects">Recent Projects</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:01614960821">0161 496 0821</a></li>
+          <li>hello@apexridgeroofing-demo.co.uk</li>
+          <li>Mon–Sat: 7:00am – 7:00pm</li>
+          <li>24/7 Emergency Leak Line</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Apex Ridge Roofing (Concept Demo). All rights reserved.</span>
+      <span>Designed &amp; Built by <strong>Trade Craft Digital</strong></span>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Call / Quote Bar -->
+  <div class="mobile-bar">
+    <a href="tel:01614960821" class="mobile-bar__call">📞 Call Now</a>
+    <a href="#calculator" class="mobile-bar__quote">Instant Estimate →</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
