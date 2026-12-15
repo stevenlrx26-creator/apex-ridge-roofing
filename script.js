@@ -121,6 +121,7 @@
   const estimateSummaryEl = document.getElementById("estimateSummary");
   const estimateIncludesEl = document.getElementById("estimateIncludes");
   const waPreviewBubbleEl = document.getElementById("waPreviewBubble");
+  let isVanScan = new URLSearchParams(window.location.search).get("src") === "van";
 
   const updateEstimate = () => {
     const svc = serviceConfig[state.service];
@@ -149,13 +150,29 @@
 
     if (waPreviewBubbleEl) {
       const matDetail = state.service === "replacement" ? ` (${mat.label})` : "";
+      const sourceLine = isVanScan
+        ? `• <span>📍 Source: Scanned Transit Van / Scaffold QR Badge</span><br />`
+        : "";
       waPreviewBubbleEl.innerHTML =
         `<strong>New Pre-Qualified Roof Lead (M20)</strong><br />` +
+        sourceLine +
         `• ${prop.label} — ${svc.label}${matDetail}<br />` +
         `• Timeline: ${urg.label}<br />` +
         `• <span>Guide Price Accepted: ${rangeText}</span>`;
     }
   };
+
+  const simVanBtn = document.getElementById("simulateVanScanBtn");
+  if (simVanBtn) {
+    simVanBtn.addEventListener("click", () => {
+      isVanScan = true;
+      updateEstimate();
+      simVanBtn.textContent = "✓ Van QR Tag Active Above";
+      if (waPreviewBubbleEl) {
+        waPreviewBubbleEl.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
+  }
 
   const bindOptionGroup = (containerId, key) => {
     const container = document.getElementById(containerId);
