@@ -60,11 +60,11 @@
         <a href="#calculator">Quote Calculator</a>
         <a href="#projects">Recent Work</a>
         <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQs</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="header__actions">
-        <a href="tel:01614960821" class="btn btn--ghost hide-tablet">0161 496 0821</a>
+        <button type="button" class="btn btn--whatsapp hide-tablet js-wa-demo">💬 WhatsApp</button>
         <a href="#calculator" class="btn btn--primary">Get Instant Estimate</a>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -532,15 +532,94 @@
       </div>
     </section>
 
+    <!-- Dedicated Contact & WhatsApp Photo Quote Section -->
+    <section class="section section--tint" id="contact">
+      <div class="container contact-layout">
+        <div>
+          <span class="eyebrow">Get In Touch</span>
+          <h2>Send an Enquiry or WhatsApp Us a Photo of Your Roof</h2>
+          <p class="muted">
+            Spotted a slipped slate, damp chimney breast, or planning a full re-roof? Send us a quick message below or
+            tap WhatsApp to send photos straight from your phone for fast advice.
+          </p>
+
+          <div class="contact-cards">
+            <button type="button" class="contact-method contact-method--wa js-wa-demo">
+              <span class="contact-method__icon">💬</span>
+              <span>
+                <strong>WhatsApp Us Roof Photos</strong>
+                <small>Tap to start a WhatsApp chat — fast photo assessments</small>
+              </span>
+            </button>
+
+            <a href="tel:01614960821" class="contact-method">
+              <span class="contact-method__icon">📞</span>
+              <span>
+                <strong>0161 496 0821</strong>
+                <small>Mon–Sat 7:00am–7:00pm • 24/7 Emergency Leak Line</small>
+              </span>
+            </a>
+
+            <div class="contact-method">
+              <span class="contact-method__icon">📍</span>
+              <span>
+                <strong>South Manchester Yard &amp; Survey Team</strong>
+                <small>Covering Greater Manchester, Stockport, Altrincham &amp; Cheshire</small>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-panel" id="contactForm">
+          <h3>Request a Free Callback or Written Quote</h3>
+          <div class="form-row form-row--split">
+            <div>
+              <label for="ctName" class="field-label">Your Name</label>
+              <input type="text" id="ctName" name="name" placeholder="e.g. Martin Hughes" required />
+            </div>
+            <div>
+              <label for="ctPostcode" class="field-label">Postcode</label>
+              <input type="text" id="ctPostcode" name="postcode" placeholder="e.g. M20 2AA" required />
+            </div>
+          </div>
+          <div class="form-row form-row--split">
+            <div>
+              <label for="ctPhone" class="field-label">Phone / WhatsApp Number</label>
+              <input type="tel" id="ctPhone" name="phone" placeholder="e.g. 07700 900123" required />
+            </div>
+            <div>
+              <label for="ctService" class="field-label">Service Needed</label>
+              <select id="ctService" name="service" class="select-input">
+                <option value="Full Roof Replacement">Full Roof Replacement</option>
+                <option value="EPDM / GRP Flat Roof">EPDM / GRP Flat Roof</option>
+                <option value="Emergency Leak / Storm Repair">Urgent Leak / Storm Repair</option>
+                <option value="Chimney & Leadwork">Chimney &amp; Leadwork</option>
+                <option value="Fascias, Soffits & Guttering">Fascias, Soffits &amp; Guttering</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="ctMessage" class="field-label">How Can We Help?</label>
+            <textarea id="ctMessage" name="message" rows="3" class="textarea-input" placeholder="Tell us roughly what's happening with your roof..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full btn--lg">Send Roof Enquiry →</button>
+          <div class="form-success" id="contactFormSuccess" hidden>
+            ✓ Enquiry received! Our Manchester surveyor will call or WhatsApp you within 30 minutes.
+          </div>
+        </form>
+      </div>
+    </section>
+
     <!-- Bottom CTA -->
     <section class="cta-banner">
       <div class="container cta-banner__inner">
         <div>
           <h2>Need an Honest Opinion on Your Roof?</h2>
-          <p>Get your instant ballpark price online or speak directly with our Manchester roofing team today.</p>
+          <p>Get your instant ballpark price online, call us, or WhatsApp a photo of your roof today.</p>
         </div>
         <div class="cta-banner__actions">
           <a href="#calculator" class="btn btn--primary btn--lg">Use Estimate Calculator</a>
+          <button type="button" class="btn btn--whatsapp btn--lg js-wa-demo">💬 WhatsApp Photos</button>
           <a href="tel:01614960821" class="btn btn--outline-light btn--lg">0161 496 0821</a>
         </div>
       </div>
@@ -579,10 +658,47 @@
     </div>
   </footer>
 
-  <!-- Mobile Sticky Call / Quote Bar -->
+  <!-- Floating Desktop WhatsApp Button -->
+  <button type="button" class="wa-float-btn js-wa-demo" aria-label="WhatsApp Us Roof Photos">
+    💬 WhatsApp Roof Photos
+  </button>
+
+  <!-- Mobile Sticky Call / WhatsApp / Quote Bar -->
   <div class="mobile-bar">
-    <a href="tel:01614960821" class="mobile-bar__call">📞 Call Now</a>
-    <a href="#calculator" class="mobile-bar__quote">Instant Estimate →</a>
+    <a href="tel:01614960821" class="mobile-bar__call">📞 Call</a>
+    <button type="button" class="mobile-bar__wa js-wa-demo">💬 WhatsApp</button>
+    <a href="#calculator" class="mobile-bar__quote">£ Estimate →</a>
+  </div>
+
+  <!-- Interactive Demo WhatsApp Flow Modal -->
+  <div class="wa-modal" id="waDemoModal" hidden>
+    <div class="wa-modal__backdrop" id="waModalBackdrop"></div>
+    <div class="wa-modal__card" role="dialog" aria-modal="true" aria-labelledby="waModalTitle">
+      <div class="wa-modal__header">
+        <strong id="waModalTitle">💬 Homeowner WhatsApp Flow (Live Demo)</strong>
+        <button type="button" class="wa-modal__close" id="waModalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="wa-modal__body">
+        <p class="wa-modal__intro">
+          On your real website, tapping any <strong>WhatsApp</strong> button opens WhatsApp straight to your
+          <code>07...</code> business mobile pre-filled like this:
+        </p>
+        <div class="wa-chat-sim">
+          <span>“Hi Apex Ridge, could I send over a couple of photos of our roof in Manchester for a rough quote please?”</span>
+        </div>
+        <p class="wa-modal__cta-note">
+          Want this custom website, £ Quote Calculator &amp; WhatsApp flow built for your roofing company?
+        </p>
+        <a
+          href="https://wa.me/27738295222?text=Hi%20Steven%2C%20I%20just%20tested%20your%20Roofing%20Demo%20and%20I%27d%20like%20a%20free%20homepage%20preview"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--whatsapp btn--full"
+        >
+          💬 Message Steven (Trade Craft Digital) on WhatsApp →
+        </a>
+      </div>
+    </div>
   </div>
 
   <script src="script.js"></script>

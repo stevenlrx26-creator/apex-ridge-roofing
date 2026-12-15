@@ -236,4 +236,25 @@
 
   bindDemoForm("heroForm", "heroFormSuccess");
   bindDemoForm("calcForm", "calcFormSuccess");
+  bindDemoForm("contactForm", "contactFormSuccess");
+
+  // Interactive WhatsApp Demo Modal
+  const waModal = document.getElementById("waDemoModal");
+  const waClose = document.getElementById("waModalClose");
+  const waBackdrop = document.getElementById("waModalBackdrop");
+
+  if (waModal) {
+    document.querySelectorAll(".js-wa-demo").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        waModal.hidden = false;
+      });
+    });
+
+    const closeModal = () => {
+      waModal.hidden = true;
+    };
+
+    if (waClose) waClose.addEventListener("click", closeModal);
+    if (waBackdrop) waBackdrop.addEventListener("click", closeModal);
+  }
 })();
