@@ -731,6 +731,49 @@ input:focus {
   margin-right: 0.5rem;
 }
 
+.wa-preview {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 1.1rem;
+}
+
+.wa-preview__head {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #166534;
+  margin-bottom: 0.4rem;
+}
+
+.wa-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #22c55e;
+  flex-shrink: 0;
+}
+
+.wa-preview__bubble {
+  background: var(--white);
+  border-left: 3px solid #22c55e;
+  border-radius: 6px;
+  padding: 0.55rem 0.7rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--slate-700);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+.wa-preview__bubble span {
+  color: #15803d;
+  font-weight: 700;
+}
+
 .calc-lead-form {
   margin-top: auto;
   padding-top: 1rem;

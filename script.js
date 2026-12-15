@@ -120,6 +120,7 @@
   const estimateRangeEl = document.getElementById("estimateRange");
   const estimateSummaryEl = document.getElementById("estimateSummary");
   const estimateIncludesEl = document.getElementById("estimateIncludes");
+  const waPreviewBubbleEl = document.getElementById("waPreviewBubble");
 
   const updateEstimate = () => {
     const svc = serviceConfig[state.service];
@@ -131,9 +132,10 @@
     const matFactor = state.service === "replacement" ? mat.mult : 1.0;
     const min = svc.baseMin * prop.mult * matFactor * urg.mult;
     const max = svc.baseMax * prop.mult * matFactor * urg.mult;
+    const rangeText = `${formatGBP(min)} – ${formatGBP(max)}`;
 
     if (estimateRangeEl) {
-      estimateRangeEl.textContent = `${formatGBP(min)} – ${formatGBP(max)}`;
+      estimateRangeEl.textContent = rangeText;
     }
 
     if (estimateSummaryEl) {
@@ -143,6 +145,15 @@
 
     if (estimateIncludesEl) {
       estimateIncludesEl.innerHTML = svc.includes.map((item) => `<li>${item}</li>`).join("");
+    }
+
+    if (waPreviewBubbleEl) {
+      const matDetail = state.service === "replacement" ? ` (${mat.label})` : "";
+      waPreviewBubbleEl.innerHTML =
+        `<strong>New Pre-Qualified Roof Lead (M20)</strong><br />` +
+        `• ${prop.label} — ${svc.label}${matDetail}<br />` +
+        `• Timeline: ${urg.label}<br />` +
+        `• <span>Guide Price Accepted: ${rangeText}</span>`;
     }
   };
 
