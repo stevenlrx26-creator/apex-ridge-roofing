@@ -1,4 +1,15 @@
 (() => {
+  // Brand logo click -> smooth scroll all the way to page top
+  document.querySelectorAll('a.brand[href="#top"]').forEach((brandLink) => {
+    brandLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (window.location.hash) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    });
+  });
+
   // Mobile navigation toggle
   const menuToggle = document.getElementById("menuToggle");
   const mainNav = document.getElementById("mainNav");
